@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 hi
 good morning
+=======
+ait
+>>>>>>> ae3b1cb (1st commit)
